@@ -1,0 +1,95 @@
+# Build artifacts
+*.o
+*.a
+*.so
+*.lib
+*.dll
+*.exe
+build/
+dist/
+*.egg-info/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.env
+.venv
+ENV/
+env.bak/
+venv.bak/
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.cache
+
+# gem5 specific
+*.out
+*.err
+m5out/
+stats.txt
+config.ini
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Lock files
+*.lock
+package-lock.json
+
+# Coverage reports
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+
+# Test outputs
+.pytest_cache/
+.tox/
+
+# Documentation build
+docs/_build/
+site/
+
+# Local configuration
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Node modules (if using any JavaScript tools)
+node_modules/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# Virtual environments
+pip-selfcheck.json
